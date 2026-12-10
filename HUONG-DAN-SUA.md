@@ -11,7 +11,7 @@ Có **2 cách** sửa web. Chọn cách nào cũng được.
 1. Mở **claude.ai/code**, bắt đầu một phiên mới.
 2. Ở ô chọn kho (repository), chọn **phattriendautulqt/lqt**. Ở ô môi trường, chọn **lqt**.
 3. Gõ yêu cầu bằng tiếng Việt bình thường, ví dụ:
-   - "Đổi giá gói 3 tháng thành 1.800.000đ"
+   - "Đổi giá gói 6 tháng thành 3.500.000đ"
    - "Thêm phần feedback học viên với 3 ý kiến sau: …"
    - "Đổi màu vàng đậm hơn một chút"
 4. Claude sửa, kiểm tra, rồi đưa lên. Khoảng **1–2 phút** sau, link web tự cập nhật.
@@ -35,8 +35,8 @@ Có **2 cách** sửa web. Chọn cách nào cũng được.
 
 | Muốn sửa | File | Gõ vào ô tìm (Ctrl + F) | Ghi chú |
 |---|---|---|---|
-| Giá gói 3 tháng | `index.html` | `1.500.000đ` | Có thể xuất hiện 1 chỗ |
-| Giá gói 6 tháng | `index.html` | `3.000.000đ` | |
+| Giá gói 6 tháng | `index.html` | `3.000.000đ` | 1 chỗ |
+| Giá gói 1 năm | `index.html` | `6.000.000đ` | 1 chỗ |
 | Zalo Trợ lý 1 | `index.html` | `0975637026` | **Có nhiều chỗ – sửa hết** |
 | Zalo Trợ lý 2 | `index.html` | `0354172556` | Có nhiều chỗ – sửa hết |
 | Email | `index.html` | `cskhlqt@gmail.com` | Có nhiều chỗ – sửa hết |
